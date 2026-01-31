@@ -1,0 +1,11 @@
+[project]
+name = "img-to-colorscript"
+version = "0.1.0"
+description = "Convert images to colorscripts for beautiful terminal display using ANSI colors"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "ipykernel>=7.1.0",
+    "matplotlib>=3.10.8",
+    "pillow>=12.1.0",
+]
